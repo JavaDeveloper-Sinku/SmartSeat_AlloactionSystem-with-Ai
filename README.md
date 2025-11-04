@@ -89,10 +89,3 @@ smartseat-frontend/
 **Sinku Singh**
 🔗 [GitHub](https://github.com/Sinkusingh)
 💼 Backend Engineer | Java | Spring Boot | Next.js | Cloud Enthusiast
-
----
-
----
-
-Agar chaho to mai ab isi `README.md` ko **automatic generate karke file** ke form me tumhare project folder ke liye bana du (download kar sakte ho)?
-```

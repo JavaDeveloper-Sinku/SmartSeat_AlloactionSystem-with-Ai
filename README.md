@@ -10,9 +10,7 @@ It provides an intuitive dashboard, secure login system, and a data-driven inter
 ✅ **Secure Authentication** — Role-based login (Admin, Staff, etc.)  
 ✅ **Interactive Dashboard** — Real-time data visualization & analytics  
 ✅ **Seat Allocation System** — Smart logic for classroom assignments  
-✅ **Responsive UI** — Works across all devices using Tailwind CSS  
-✅ **Modular Components** — Clean and maintainable code structure  
-✅ **Dark Gradient Sidebar** — Elegant and minimal design
+✅ **Responsive UI** — Works across all devices using Tailwind CSS   
 
 ---
 
@@ -52,8 +50,6 @@ npm install
 npm run dev
 ```
 
-App will be live on: [http://localhost:3000](http://localhost:3000)
-
 ### 4️⃣ Build for Production
 
 ```bash
@@ -87,5 +83,4 @@ smartseat-frontend/
 ## 👨‍💻 Author
 
 **Sinku Singh**
-🔗 [GitHub](https://github.com/Sinkusingh)
 💼 Backend Engineer | Java | Spring Boot | Next.js | Cloud Enthusiast

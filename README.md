@@ -1,7 +1,7 @@
 # 🎓 SmartSeat – Exam Seating System (Frontend)
 
 SmartSeat is a modern **Next.js + Tailwind CSS** powered frontend for managing and automating exam seating arrangements efficiently.  
-It provides an intuitive dashboard, secure login system, and a data-driven interface for admins to allocate students to classrooms seamlessly.
+It provides an intuitive dashboard, a secure login system, and a data-driven interface for admins to allocate students to classrooms seamlessly.
 
 ---
 
@@ -56,7 +56,6 @@ npm run dev
 npm run build
 npm run start
 ```
-
 ---
 
 ## 🗂️ Folder Structure
@@ -77,7 +76,6 @@ smartseat-frontend/
 ├── README.md
 └── next.config.js
 ```
-
 ---
 
 ## 👨‍💻 Author

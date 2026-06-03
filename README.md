@@ -81,4 +81,4 @@ smartseat-frontend/
 ## 👨‍💻 Author
 
 **Sinku Singh**
-💼 Backend Engineer | Java | Spring Boot | Next.js | Cloud Enthusiast
+💼 Backend Engineer | Java | Spring Boot | Next.js 
